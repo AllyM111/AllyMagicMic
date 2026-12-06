@@ -1,0 +1,40 @@
+Ally Magic Mic - Licence agreement (DRAFT: have a lawyer review before you sell this)
+=====================================================================================
+
+Please read this before installing. By installing or using Ally Magic Mic you agree to it.
+
+1. Who we are
+   Ally Magic Mic is published by AllyCyberDev (TODO-RELEASE write the legal name of the seller and a contact email address here).
+
+2. What you may do
+   You may install Ally Magic Mic on the computers you own or control and use it for personal or business work.
+   The audio you make with it belongs to you. We do not claim any right to it.
+
+3. What you may not do
+   - Copy, sell, rent or share the program itself, or remove its notices.
+   - Reverse engineer it, except where the law lets you do that despite this rule.
+   - Use it to pretend to be another real person in order to deceive, defraud, harass or threaten anyone, or to break the law.
+     You are responsible for having the right to record, change and publish any voice or text you use.
+
+4. Your privacy
+   Ally Magic Mic works entirely on your computer and does not connect to the internet. Your recordings, voices, projects and settings
+   stay on your computer (settings and the voice library in %APPDATA%\AllyCyberDev\AllyMagicMic, recordings in your Documents folder).
+   We do not receive any of it. Uninstalling asks before deleting settings and never deletes your recordings or projects.
+
+5. Other people's software
+   Ally Magic Mic includes or uses components from others under their own licences (JUCE, eSpeak NG, LAME, SQLite). They are listed in
+   THIRD-PARTY-NOTICES.txt. Those licences apply to those components, and nothing here limits your rights under them.
+
+6. Voices
+   The built-in voices are made by a speech synthesiser. They sound synthetic. They are not recordings of real people.
+
+7. No guarantee
+   The program is provided "as is". Audio software can fail, and computers can lose files. Keep copies of anything important.
+   As far as the law allows, we are not responsible for lost data or for indirect or consequential loss, and our total responsibility
+   to you is limited to the price you paid for the program. Nothing here limits rights you have by law that cannot be limited.
+
+8. Changes and ending
+   If you break this agreement your right to use the program ends. Uninstall it and delete your copies.
+
+9. Law
+   This agreement is governed by the law of TODO-RELEASE write the country or state whose law applies.

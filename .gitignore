@@ -1,0 +1,6 @@
+build/
+ThirdParty/
+*.wav
+*.tmp
+.vs/
+out/

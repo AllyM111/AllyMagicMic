@@ -1,0 +1,27 @@
+Ally Magic Mic - third-party components
+=======================================
+
+Ally Magic Mic runs entirely on your computer. It does not connect to the internet.
+
+JUCE 8 (user interface and audio framework)
+  Licence: used under a JUCE commercial licence from Raw Material Software Limited (TODO-RELEASE confirm the licence has been bought and is valid for this product and release).
+  https://juce.com
+
+eSpeak NG (offline text-to-speech engine)
+  Licence: GNU General Public Licence version 3 (GPLv3) or later.
+  Ally Magic Mic starts eSpeak NG as a separate program (the espeak-ng folder in the installation folder). It is not linked into the app.
+  The full licence text is in the espeak-ng folder (TODO-RELEASE confirm that the licence file from the eSpeak NG release is included there).
+  Source code: https://github.com/espeak-ng/espeak-ng  (version bundled: TODO-RELEASE write the exact version and source link or archive)
+  You may replace the espeak-ng folder with another build of eSpeak NG.
+
+LAME (MP3 encoder, used only when you save a .mp3)
+  Licence: GNU Lesser General Public Licence version 2.1 or later (LGPL).
+  Ally Magic Mic does not contain LAME. It loads libmp3lame.dll from the lame folder in the installation folder when you export an MP3.
+  You may replace that file with another build of LAME. If it is missing, MP3 export is switched off and WAV export keeps working.
+  The licence text is in the lame folder (TODO-RELEASE confirm the licence file is included and write the exact LAME version and source link: https://lame.sourceforge.io).
+  MP3 patents: the MP3 patents have expired in most countries (check the rules where you sell the app).
+
+SQLite (local database for your voice library and project list)
+  Public domain. https://sqlite.org
+
+Voices made by eSpeak NG sound synthetic. They are not recordings of real people.
